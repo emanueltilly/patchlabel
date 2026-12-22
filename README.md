@@ -6,7 +6,7 @@
 
 **Design and print patch panel labels that fit, on your Mac.**
 
-[![Checks](https://github.com/emanueltilly/patchpanel-label-maker/actions/workflows/check.yml/badge.svg)](https://github.com/emanueltilly/patchpanel-label-maker/actions/workflows/check.yml)
+[![Checks](https://github.com/emanueltilly/patchlabel/actions/workflows/check.yml/badge.svg)](https://github.com/emanueltilly/patchlabel/actions/workflows/check.yml)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111111?logo=apple)
 ![Swift](https://img.shields.io/badge/Swift-AppKit%20%2B%20SwiftUI-FF6A13?logo=swift&logoColor=white)
 
@@ -32,8 +32,8 @@ PatchLabel makes label strips for network, audio, video and fibre patch panels. 
 You need macOS 14 or later and Apple's Command Line Tools (`xcode-select --install`). Xcode is not needed.
 
 ```sh
-git clone https://github.com/emanueltilly/patchpanel-label-maker.git
-cd patchpanel-label-maker
+git clone https://github.com/emanueltilly/patchlabel.git
+cd patchlabel
 scripts/build-app.sh --install --open
 ```
 
